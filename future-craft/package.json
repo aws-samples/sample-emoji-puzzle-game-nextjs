@@ -12,7 +12,7 @@
     "postinstall": "rm -rf node_modules/@img/sharp* node_modules/sharp 2>/dev/null || true"
   },
   "dependencies": {
-    "next": "15.5.14",
+    "next": "15.5.18",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
